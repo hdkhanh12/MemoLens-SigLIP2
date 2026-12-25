@@ -1,0 +1,7 @@
+SigLIP 2 Base (patch size 16, image resolution 224)
+Original model by Google, distributed under Apache License 2.0.
+Source: https://huggingface.co/google/siglip2-base-patch16-224/tree/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2
+Changes for MemoLens: the original checkpoint was converted into separate FP32 ONNX
+image and text encoders (onnx/image_fp32.onnx and onnx/text_fp32.onnx).
+The source folder contains the matching processor and tokenizer files.
+See LICENSE for the Apache License 2.0. This is a third-party conversion.
